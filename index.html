@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página - Luna Criações</title>
+
+    <link rel="icon" href="src/img/favicon-32x32.png" type="image/x-icon">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sour+Gummy:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link rel="stylesheet" href="src/css/reset.css">
+    <link rel="stylesheet" href="src/css/style.css">
+    <link rel="stylesheet" href="src/css/nav.css">
+
+    <!-- Primeira tentativa / esboço de um site vitrine 09/07 -->
+    <!-- Realizei a parte do cabeçalho com logo e barra de navegação superior 09/07 -->
+    <!-- Realizei a onde ficaram simbolizados os ícones de separação de sessões 10/07 -->
+    <!-- Realizei a criação do HTMLs para cada seção de produtos, separei a estilização do NAV em um CSS separado para utilizar nos outros HTML
+      e comecei a estilização da seção de bolsas 14/07 -->
+    <!-- Realizei a estilização de cada uma das seções, e procurando backgrounds para as páginas (verificar possibilidade de deixar tudo que for
+     global em um único arquivo css, atualmente temos um para página principal, um para nav e outro para descrição)  15/07 -->
+    <!-- Somente busca por imagens para compor o site, background, telas das sessões e os proprios ícones das sessões 16,17/07-->
+    <!-- Realizei a junção do CSS, agora a estilização do cabeçalho + estilização da seção no NAV, realizei novas imagens para os ícones na tela principal
+     e comecei a estilização dos produtos já dentro das seções (bolsas já tem modelo pronto) 21/07-->
+    <!-- Finalizei a estilização dos produtos, por enquanto todas as páginas compartilham o mesmo CSS pois quero criar uma para cada quando for colocar as
+     imagens reais, mas o modelo está pronto. Preciso realizar um pente fino nas classes, nomes e afins 22/07 -- estou com a ideia de colocar um carrossel
+     de imagens antes das categorias de produtos, porem não sei fazer sozinho ainda-->
+    <!-- Comecei um esboço de como quero fazer o carrossel, também tive a ideia de uma imagem em formato de desenho apontando para ele 27,28/07-->
+    <!-- Realizei o pente fino e alteração de praticamente todos os nomes de classes do HTML, ficando bem mais intuitivo e separado o que referente a cada
+     parte do código, também já linquei o whastapp e instagram em seus respectivos botões 29,30/07-->
+    <!-- Realizei a página e estilização sobre nós, onde ficará descrita uma biografia 31/07-->
+    <!-- Estudei um pouco sobre mas realmente não consegui realizar o carrossel sozinho, tanto o carrossel como a parte de dúvidas que quero utilizar JS
+     precisarei de uma colinha, as ideias são de exercícios do Dev Quest, comecei o carrossel 05/08-->
+    <!-- Construção e finalização do carrossel, tudo pronto, agora falta as fotos reais 06,07/08-->
+</head>
+
+<body>
+
+    <header class="cabecalho">
+
+        <a href="index.html" class="logo">
+            <img src="src/img/Logo.jpg" alt="">
+            <h1> Luna Criações </h1>
+        </a>
+
+        <nav>
+            <ul class="menu">
+                <li><a href="https://www.contate.me/5562993579139" target="_blank"> Entre em contato Conosco! <i
+                            class="fab fa-whatsapp"></i></a></li>
+
+                <li><a href="https://www.instagram.com/lunacriacoes_?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="
+                        target="_blank">
+                        Nos siga no Instagram! <i class="fab fa-instagram"></i></a></li>
+
+                <li><a href="html/duvida.html"> Dúvidas Frequentes <i class="fa-solid fa-clipboard-question"></i></a>
+                </li>
+
+                <li><a href="html/sobre.html"> Sobre Nós! <i class="fas fa-user"></i></a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <div class="carrossel">
+
+        <a href="#" id="seta-voltar" class="seta-voltar opacidade">
+            <img class="imagem-seta" src="src/img/seta.png" alt="">
+        </a>
+
+        <div class="carrossel-imagem imagem1 mostrar">
+
+        </div>
+
+        <div class="carrossel-imagem imagem2">
+        </div>
+
+        <div class="carrossel-imagem imagem3">
+        </div>
+
+        <div class="carrossel-imagem imagem4">
+        </div>
+
+        <div class="carrossel-imagem imagem5">
+        </div>
+
+        <div class="carrossel-imagem imagem6">
+        </div>
+
+        <div class="carrossel-imagem imagem7">
+        </div>
+
+        <div class="carrossel-imagem imagem8">
+        </div>
+
+        <div class="carrossel-imagem imagem9">
+        </div>
+
+        <div class="carrossel-imagem imagem10">
+        </div>
+
+        <a href="#" id="seta-avancar" class="seta-avancar">
+            <img class="imagem-seta" src="src/img/seta.png" alt="">
+        </a>
+
+        <img class="carrossel-icon-imagem" src="src/img/imagem-carrosel.png" alt="">
+
+    </div>
+
+    <div class="categoria-caixa">
+        <h1 class="categoria-titulo"> Categorias de Produtos </h1>
+    </div>
+
+    <div class="categorias-opcoes">
+
+        <div class="categoria-bolsa">
+            <a href="html/bolsa.html">
+                <img src="src/img/bolsa-icon.png" alt="">
+            </a>
+        </div>
+
+        <div class="categoria-colar">
+            <a href="html/colar.html">
+                <img src="src/img/colar-icon.png" alt="">
+            </a>
+        </div>
+
+        <div class="categoria-brinco">
+            <a href="html/brinco.html">
+                <img src="src/img/brinco-icon.png" alt="">
+            </a>
+        </div>
+
+        <div class="categoria-macrame">
+            <a href="html/macrame.html">
+                <img src="src/img/macrame-icon.png" alt="">
+            </a>
+        </div>
+
+        <div class="categoria-tapete">
+            <a href="html/tapete.html">
+                <img src="src/img/tapete-icon.png" alt="">
+            </a>
+        </div>
+    </div>
+
+</body>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/js/all.min.js"
+    integrity="sha512-Tn2m0TIpgVyTzzvmxLNuqbSJH3JP8jm+Cy3hvHrW7ndTDcJ1w5mBiksqDBb8GpE2ksktFvDB/ykZ0mDpsZj20w=="
+    crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<script type="text/javascript" src="src/js/painel.js"></script>
+
+</html>

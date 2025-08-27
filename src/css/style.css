@@ -1,0 +1,340 @@
+body {
+    font-family: "Sour Gummy", sans-serif;
+    background-image: url(../img/background-all.jpg);
+}
+
+/* carrossel de imagens */
+
+.carrossel {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    height: 700px;
+    margin-top: 20px;
+
+    border-radius: 50px;
+}
+
+.carrossel .carrossel-imagem {
+    position: absolute;
+    background-repeat: no-repeat;
+    background-position: center;
+
+    height: 700px;
+    width: 1600px;
+
+    transition: 0.5s ease-out;
+    opacity: 0;
+
+    border-radius: 50px;
+}
+
+.carrossel .carrossel-imagem.mostrar {
+    opacity: 1;
+}
+
+.imagem1 {
+    background-image: url(../img/carrossel-teste-1.jpg);
+    background-size: cover;
+}
+
+.imagem2 {
+    background-image: url(../img/carrossel-teste-2.jpg);
+    background-size: cover;
+}
+
+.imagem3 {
+    background-image: url(../img/carrossel-teste-3.jpg);
+    background-size: cover;
+}
+
+.imagem4 {
+    background-image: url(../img/carrossel-teste-4.jpg);
+    background-size: cover;
+}
+
+.imagem5 {
+    background-image: url(../img/carrossel-teste-5.jpg);
+    background-size: cover;
+}
+
+.imagem6 {
+    background-image: url(../img/carrossel-teste-6.jpg);
+    background-size: cover;
+}
+
+.imagem7 {
+    background-image: url(../img/carrossel-teste-7.jpg);
+    background-size: cover;
+}
+
+.imagem8 {
+    background-image: url(../img/carrossel-teste-8.jpg);
+    background-size: cover;
+}
+
+.imagem9 {
+    background-image: url(../img/carrossel-teste-9.jpg);
+    background-size: cover;
+}
+
+.imagem10 {
+    background-image: url(../img/carrossel-teste-10.jpg);
+    background-size: cover;
+}
+
+.seta-voltar,
+.seta-avancar {
+    position: absolute;
+    z-index: 1;
+}
+
+.seta-voltar {
+    left: 9%;
+    transform: rotateY(180deg);
+}
+
+.seta-avancar {
+    right: 9%;
+}
+
+.seta-voltar .imagem-seta,
+.seta-avancar .imagem-seta {
+    width: 50px;
+    height: 50px;
+}
+
+.opacidade {
+    opacity: 0.6;
+    cursor: default;
+}
+
+.carrossel .carrossel-icon-imagem {
+    position: absolute;
+    height: 350px;
+    width: 350px;
+
+    border-radius: 50%;
+
+    margin-right: -1450px;
+    margin-bottom: -420px;
+}
+
+@media (max-width: 425px) {
+
+    .carrossel {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .carrossel .carrossel-imagem {
+        height: 500px;
+        width: 900px;
+
+        margin-left: 600px;
+    }
+}
+
+/* título da seção */
+
+.categoria-caixa {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: #a6d5c6;
+    border-radius: 20px;
+    color: black;
+
+    margin-top: 80px;
+    margin-left: 250px;
+    margin-right: 250px;
+}
+
+.categoria-caixa .categoria-titulo {
+    font-size: 50px;
+}
+
+/* seção com opções sobre as categorias */
+
+.categorias-opcoes {
+    margin-top: 70px;
+    display: flex;
+    justify-content: space-around;
+
+    margin-bottom: 50px;
+}
+
+.categorias-opcoes .categoria-bolsa img {
+    width: 300px;
+    height: 220px;
+
+    border-radius: 20px;
+}
+
+.categorias-opcoes .categoria-colar img {
+    width: 300px;
+    height: 220px;
+
+    border-radius: 20px;
+}
+
+.categorias-opcoes .categoria-brinco img {
+    width: 300px;
+    height: 220px;
+
+    border-radius: 20px;
+}
+
+.categorias-opcoes .categoria-macrame img {
+    width: 300px;
+    height: 220px;
+
+    border-radius: 20px;
+}
+
+.categorias-opcoes .categoria-tapete img {
+    width: 300px;
+    height: 220px;
+
+    border-radius: 20px;
+}
+
+/* estilização página sobre */
+
+.section-sobre {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin-top: 60px;
+    margin-bottom: 50px;
+}
+
+.section-sobre .caixa-sobre {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+
+    width: 800px;
+    height: 1000px;
+
+    background-color: #a6d5c6;
+
+    border-radius: 50px;
+}
+
+.section-sobre .caixa-sobre img {
+    max-width: 450px;
+    margin-top: 50px;
+
+    border-radius: 10%;
+}
+
+.section-sobre .informacoes-sobre {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.section-sobre .informacoes-sobre .nome-sobre {
+    font-size: 40px;
+
+    margin-top: 20px;
+}
+
+.section-sobre .informacoes-sobre .sobre {
+    font-size: 20px;
+    padding: 10px 50px;
+}
+
+/* estilização da página dúvidas */
+
+.acordeon-body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 80vh;
+}
+
+.acordeon {
+    width: 900px;
+    min-height: 500px;
+
+    background-color: #a6d5c6;
+    box-shadow: 0 27px 49px -25px rgba(0, 0, 0, 0.3);
+
+    display: flex;
+    align-items: center;
+    border-radius: 30px;
+
+    position: relative;
+}
+
+.acordeon .ilustracao {
+    position: absolute;
+    left: -250px;
+
+    height: 450px;
+    width: 450px;
+
+    border-radius: 50%;
+}
+
+.acordeon .acordeon-conteudo {
+    width: 90%;
+    padding-left: 225px;
+}
+
+.acordeon .acordeon-conteudo h1 {
+    font-size: 40px;
+
+    margin-bottom: 20px;
+}
+
+.acordeon .acordeon-lista .acordeon-item {
+    cursor: pointer;
+    background-image: url(../img/seta-fechada.png);
+    background-repeat: no-repeat;
+    background-position: top 8px right 0;
+    background-size: 15px;
+
+    border-bottom: 1px solid rgb(0, 0, 0);
+    margin: 10px 0;
+}
+
+.acordeon .acordeon-lista .acordeon-item:last-child {
+    border-bottom: none;
+}
+
+.acordeon .acordeon-lista .acordeon-item .acordeon-pergunta {
+    padding-bottom: 15px;
+    transition: 0.2s ease;
+    font-size: 25px;
+    width: 90%;
+    font-weight: 500;
+}
+
+.acordeon .acordeon-lista .acordeon-item .acordeon-resposta {
+    display: none;
+    padding-bottom: 15px;
+    font-size: 20px;
+}
+
+.acordeon .acordeon-lista .acordeon-item.ativo h2 {
+    font-size: 27px;
+    font-weight: 800;
+}
+
+.acordeon .acordeon-lista .acordeon-item.ativo .acordeon-resposta {
+    display: block;
+}
+
+.acordeon .acordeon-lista .acordeon-item.ativo {
+    background-image: url(../img/seta_aberta.png);
+}
